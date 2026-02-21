@@ -1,0 +1,120 @@
+{
+  "id": {
+    "personal_information": {
+      "name": "MUHAMMAD DWIKI PUTRA",
+      "address": "Jln. Anggrek, Tobek Godang, Binawidya, Pekanbaru, Riau",
+      "contact": {
+        "phone": "+62 85974727274",
+        "email": "dwikiputra678@gmail.com"
+      },
+      "summary": "IT Support & Junior IT Engineer dengan pengalaman troubleshooting jaringan, maintenance hardware, serta monitoring sistem laboratorium komputer. Memiliki pemahaman networking (CCNA level), instalasi perangkat jaringan, serta pemeliharaan server dan perangkat user. Terbiasa menangani problem teknis secara cepat dan sistematis."
+    },
+    "education": [
+      {
+        "institution": "Universitas Islam Kuantan Singingi (UNIKS)",
+        "graduation_year": "2024",
+        "major": "Teknik Informatika (TI)"
+      }
+    ],
+    "experience": [
+      {
+        "role": "Web Developer - Freelance",
+        "period": "April 2025 - Sekarang",
+        "responsibilities": [
+          "Mengembangkan aplikasi travel agent berbasis Laravel dan Filament Admin Dashboard dengan fitur pemesanan dan manajemen data.",
+          "Sedang mengintegrasikan payment gateway Midtrans untuk sistem pembayaran online website tour.",
+          "Membuat dokumentasi teknis dan spesifikasi sistem.",
+          "Melakukan pengecekan ulang dan refactoring code untuk meminimalkan bug."
+        ]
+      },
+      {
+        "role": "Internship Laboratrium Teknik Universitas Islam Kuantan Singingi",
+        "period": "Januari 2024 - April 2024",
+        "responsibilities": [
+          "Memastikan Jaringan terkoneksi dengan baik.",
+          "Menjaga performa komputer berada pada kondisi maksimal untuk pembelajaran mahasiswa.",
+          "Melakukan pemecahan masalah terhadap jaringan komputer.",
+          "Melakukan pemantauan aktivitas komputer laboratorium agar digunakan dengan semestinya."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Sistem Travel Agent (Laravel + Filament + Midtrans)",
+        "description": "Aplikasi pemesanan dan manajemen data dengan dashboard admin dan integrasi payment gateway."
+      },
+      {
+        "name": "Sistem Terintegrasi Administrasi Ujian Sidang Skripsi",
+        "description": "Web app untuk mengintegrasikan data syarat sidang dari berbagai lembaga kampus."
+      },
+      {
+        "name": "IoT Hydroponik Management System",
+        "description": "Manajemen nutrisi dan pH hydroponik berbasis IoT dengan dashboard Blynk."
+      }
+    ],
+    "skills_category": {
+      "hardware": "Keahlian Hardware & Infrastruktur",
+      "software": "Keterampilan Teknis Perangkat Lunak",
+      "management": "Manajemen Teknis"
+    }
+  },
+  "en": {
+    "personal_information": {
+      "name": "MUHAMMAD DWIKI PUTRA",
+      "address": "Anggrek St., Tobek Godang, Binawidya, Pekanbaru, Riau",
+      "contact": {
+        "phone": "+62 85974727274",
+        "email": "dwikiputra678@gmail.com"
+      },
+      "summary": "IT Support & Junior IT Engineer with experience in network troubleshooting, hardware maintenance, and computer lab system monitoring. Possesses networking knowledge (CCNA level), network device installation, and server/user device maintenance. Adept at handling technical problems quickly and systematically."
+    },
+    "education": [
+      {
+        "institution": "Islamic University of Kuantan Singingi (UNIKS)",
+        "graduation_year": "2024",
+        "major": "Informatics Engineering"
+      }
+    ],
+    "experience": [
+      {
+        "role": "Freelance Web Developer",
+        "period": "April 2025 - Present",
+        "responsibilities": [
+          "Developing travel agent applications based on Laravel and Filament Admin Dashboard with booking and data management features.",
+          "Currently integrating Midtrans payment gateway for tour website online payment systems.",
+          "Creating technical documentation and system specifications.",
+          "Performing code re-checking and refactoring to minimize bugs."
+        ]
+      },
+      {
+        "role": "Engineering Laboratory Internship at UNIKS",
+        "period": "January 2024 - April 2024",
+        "responsibilities": [
+          "Ensuring proper network connectivity.",
+          "Maintaining computer performance at maximum condition for student learning.",
+          "Troubleshooting computer networks.",
+          "Monitoring laboratory computer activities for proper usage."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Travel Agent System (Laravel + Filament + Midtrans)",
+        "description": "Booking and data management application with admin dashboard and payment gateway integration."
+      },
+      {
+        "name": "Integrated Thesis Examination Administration System",
+        "description": "Web app to integrate examination requirement data from various campus institutions."
+      },
+      {
+        "name": "IoT Hydroponic Management System",
+        "description": "IoT-based hydroponic nutrition and pH management with Blynk dashboard."
+      }
+    ],
+    "skills_category": {
+      "hardware": "Hardware & Infrastructure Expertise",
+      "software": "Software Technical Skills",
+      "management": "Technical Management"
+    }
+  }
+}
